@@ -81,7 +81,7 @@ return (
           <button
             type="button"
             onClick={toggleTheme}
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:border-primary"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:border-primary"
             aria-label="Toggle theme"
           >
             {isDark ? <SunMedium size={18} /> : <Moon size={18} />}
@@ -100,7 +100,7 @@ return (
           <button
             type="button"
             onClick={toggleTheme}
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:border-primary"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:border-primary"
             aria-label="Toggle theme"
           >
             {isDark ? <SunMedium size={18} /> : <Moon size={18} />}
@@ -108,7 +108,7 @@ return (
 
           <motion.button
             type="button"
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border bg-card text-foreground"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-border bg-card text-foreground"
             onClick={() => setMenuOpen(!menuOpen)}
             whileTap={{ scale: 0.95 }}
             aria-label={menuOpen ? "Close menu" : "Open menu"}
@@ -126,7 +126,7 @@ return (
         <>
           {/* Backdrop */}
           <motion.div
-            className="fixed inset-0 z-40 bg-background/80 backdrop-blur-sm lg:hidden"
+            className="fixed inset-0 z-40 bg-background/80 lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -166,7 +166,7 @@ return (
 
               <button
                 type="button"
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-secondary transition-colors hover:text-foreground"
+                className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-secondary transition-colors hover:text-foreground"
                 onClick={() => setMenuOpen(false)}
                 aria-label="Close menu"
               >

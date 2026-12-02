@@ -78,7 +78,7 @@ const faqItems = [
 const AboutPage = () => {
   return (
     <main className="min-h-screen bg-background text-foreground">
-      <section className="border-b border-border bg-background/80 backdrop-blur">
+      <section className="border-b border-border bg-background">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-20 text-center md:text-left">
           <p className="text-primary text-sm font-semibold uppercase tracking-[0.18em] mb-4">
             About Neuctra

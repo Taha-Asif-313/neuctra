@@ -41,8 +41,6 @@ export default function ProductsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
       {/* Background */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
-        <div className="absolute left-1/2 top-0 h-[420px] w-[700px] -translate-x-1/2 rounded-full bg-primary/[0.07] blur-[140px]" />
-        <div className="absolute -right-40 top-[40%] h-80 w-80 rounded-full bg-primary/[0.05] blur-[120px]" />
       </div>
 
       {/* Hero */}
@@ -226,7 +224,6 @@ export default function ProductsPage() {
       {/* Philosophy */}
       <section className="mx-auto max-w-7xl px-5 pb-24 sm:px-8 lg:px-12">
         <div className="relative overflow-hidden rounded-3xl border border-border">
-          <div className="pointer-events-none absolute -right-20 -top-32 h-72 w-72 rounded-full bg-primary/[0.04] blur-[90px]" />
 
           <div className="relative p-6 sm:p-10 lg:p-14">
             <div className="max-w-2xl">

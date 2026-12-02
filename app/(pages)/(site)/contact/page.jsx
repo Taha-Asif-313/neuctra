@@ -10,7 +10,7 @@ export const metadata = {
 export default function ContactPage() {
   return (
     <main className="flex min-h-screen flex-col bg-background text-foreground">
-      <header className="border-b border-border bg-background/80 backdrop-blur">
+      <header className="border-b border-border bg-background">
         <div className="mx-auto max-w-6xl px-4 py-12 text-center sm:px-6 sm:py-16 md:py-20 md:text-left">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-primary">Start a conversation</p>
           <h1 className="mb-4 text-3xl font-bold sm:text-4xl md:text-5xl">Discuss your business or software challenge</h1>

@@ -87,7 +87,7 @@ export function MotionPreferenceProvider({ children }) {
           aria-pressed={paused}
           aria-label={paused ? "Play animations" : "Pause animations"}
           title={paused ? "Play animations" : "Pause animations"}
-          className="fixed bottom-4 left-4 z-40 flex h-9 w-9 items-center justify-center rounded-full border border-border bg-card text-secondary backdrop-blur transition-colors hover:border-primary hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          className="fixed bottom-4 left-4 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-border bg-card text-secondary transition-colors hover:border-primary hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           {paused ? <Play size={14} /> : <Pause size={14} />}
         </button>

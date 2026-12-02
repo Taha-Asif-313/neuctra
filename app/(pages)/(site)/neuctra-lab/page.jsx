@@ -162,8 +162,6 @@ export default function NeuctraLabPage() {
     <main className="relative isolate overflow-hidden">
       {/* Background */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
-        <div className="absolute -top-32 left-1/2 h-[480px] w-[760px] -translate-x-1/2 rounded-full bg-primary/[0.08] blur-[140px]" />
-        <div className="absolute right-[-160px] top-[35%] h-80 w-80 rounded-full bg-primary/[0.05] blur-[120px]" />
       </div>
 
       <script
@@ -234,7 +232,6 @@ export default function NeuctraLabPage() {
 
           {/* Hero visual */}
           <div className="relative mx-auto w-full max-w-lg">
-            <div className="absolute inset-8 rounded-full bg-primary/[0.10] blur-[80px]" />
 
             <div className="relative overflow-hidden rounded-3xl border border-border bg-card/80 p-5 shadow-2xl shadow-primary/[0.04] sm:p-7">
               <div className="flex items-center justify-between border-b border-border pb-5">
@@ -376,7 +373,6 @@ export default function NeuctraLabPage() {
       {/* Learning tracks */}
       <section className="mx-auto max-w-7xl px-5 pb-20 sm:px-8 lg:px-12">
         <div className="relative overflow-hidden rounded-3xl border border-border bg-card/70 p-6 sm:p-10 lg:p-12">
-          <div className="pointer-events-none absolute -right-20 -top-32 h-72 w-72 rounded-full bg-primary/[0.07] blur-[100px]" />
 
           <div className="relative mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
             <div className="max-w-2xl">

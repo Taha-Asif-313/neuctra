@@ -1,14 +1,15 @@
-import NeuctraCircuitBg from "./HeroSection/NeuctraCircuitBg";
 import HeroContent from "./HeroSection/HeroContent";
+import CapabilityStrip from "@/app/components/Home/CapabilityStrip";
+import HeroSphere3D from "@/app/components/three/HeroSphere3D";
 
 export default function HeroLanding() {
   return (
-    <div className="relative isolate overflow-hidden">
-      <NeuctraCircuitBg className="absolute inset-0 z-0 opacity-70 [mask-image:radial-gradient(ellipse_90%_55%_at_50%_0%,#000_30%,transparent_100%)]" />
-      <div className="absolute inset-0 z-0 bg-gradient-to-b from-background/75 via-background/75 to-transparent" />
-      <div className="relative z-10">
-        <HeroContent />
-      </div>
+    // clip, not hidden: keeps the wide 3D art from widening the mobile viewport.
+    <div className="relative isolate overflow-x-clip">
+      {/* The primary sphere rising behind the headline, top centre. */}
+      <HeroSphere3D className="pointer-events-none absolute left-1/2 top-0 -z-10 h-[940px] w-[1900px] -translate-x-1/2 sm:h-[820px] sm:w-[1700px] lg:h-[780px]" />
+      <HeroContent />
+      <CapabilityStrip />
     </div>
   );
 }

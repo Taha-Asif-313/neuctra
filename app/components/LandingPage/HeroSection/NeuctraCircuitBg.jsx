@@ -188,7 +188,7 @@ const PULSE = 0.16; // visible pulse length (fraction of the trace)
 
 export default function NeuctraCircuitBg({ className = "" }) {
   const still = useMotionStill();
-  const traces = useMemo(buildTraces, []);
+  const traces = useMemo(() => buildTraces(), []);
 
   return (
     <div

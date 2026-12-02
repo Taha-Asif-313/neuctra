@@ -1,31 +1,27 @@
-"use cleint";
-import React from "react";
-import { Accordion } from "@neuctra/ui";
+import Link from "next/link";
 import HeroLanding from "@/app/components/LandingPage/HeroLanding";
-import EcosystemOverviewSection from "@/app/components/LandingPage/EcosystemOverviewSection";
-import ProductsSection from "@/app/components/LandingPage/ProductSection";
-import BrandMetricsSection from "@/app/components/LandingPage/BrandMetricsSection";
-import FeatureShowcaseSection from "@/app/components/LandingPage/FeatureShowcaseSection";
-import SolutionsSection from "@/app/components/LandingPage/SolutionsSection";
-import ContactSection from "@/app/components/LandingPage/ContactSection";
-import WhyNeuctra from "@/app/components/LandingPage/WhyNeuctra";
-import ServicesSection from "@/app/components/LandingPage/ServicesSection";
-import ProcessSection from "@/app/components/LandingPage/ProcessSection";
-import TestimonialsSection from "@/app/components/LandingPage/TestimonialsSection";
-import CTASection from "@/app/components/LandingPage/CTASection";
-import ScrollReveal from "@/app/components/patterns/ScrollReveal";
+import WaysToWork from "@/app/components/Home/WaysToWork";
+import ProblemsSection from "@/app/components/Home/ProblemsSection";
+import ServicesDeck from "@/app/components/Home/ServicesDeck";
+import ProductBento from "@/app/components/Home/ProductBento";
+import ProcessSection from "@/app/components/Home/ProcessSection";
+import LabSection from "@/app/components/Home/LabSection";
+import WhereWeWork from "@/app/components/Home/WhereWeWork";
+import FaqSection from "@/app/components/Home/FaqSection";
+import ClosingSection from "@/app/components/Home/ClosingSection";
 import { MotionPreferenceProvider } from "@/app/components/patterns/MotionPreference";
 import products from "@/app/data/products";
 
+const DESCRIPTION =
+  "Neuctra builds custom software, CRMs, POS systems, business websites and SaaS MVPs for businesses in Pakistan and worldwide, plus products for developers.";
+
 export const metadata = {
-  title: "Custom Software, SaaS & Business Solutions",
-  description:
-    "Neuctra builds software products and custom SaaS, websites, CRM, POS, e-commerce, and automation solutions for businesses and founders.",
+  title: { absolute: "Neuctra | Custom Software, CRM & POS Development" },
+  description: DESCRIPTION,
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Custom Software, SaaS & Business Solutions | Neuctra",
-    description:
-      "Build useful software products and solve business problems with custom technology from Neuctra.",
+    title: "Neuctra | Custom Software, CRM & POS Development",
+    description: DESCRIPTION,
     url: "https://neuctra.com/",
   },
 };
@@ -33,118 +29,171 @@ export const metadata = {
 const productNames = products
   .map(({ name }) => name.replace(/^Neuctra /, ""))
   .join(", ");
-const productFaqAnswer = `The Neuctra product ecosystem includes ${productNames}, and continues to grow with new products and digital services.`;
+
+const guide = (slug, label) => (
+  <Link
+    href={`/insights/${slug}`}
+    className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-primary"
+  >
+    {label}
+  </Link>
+);
+
+// `text` feeds the FAQ structured data; `content` is what visitors see.
 const faqItems = [
   {
-    title: "What is Neuctra?",
-    content:
-      "Neuctra is a software products and technology solutions company building practical digital products and custom technology systems for real-world problems.",
+    title: "How much does custom software cost?",
+    text: "It depends on scope: how many workflows and integrations are involved, and who looks after hosting. Once we understand the problem, you get a written estimate before any work starts.",
+    content: (
+      <>
+        It depends on scope: how many workflows and integrations are involved,
+        and who looks after hosting. Once we understand the problem, you get a
+        written estimate before any work starts. Our guide on{" "}
+        {guide("custom-software-development-cost", "what custom software costs")}{" "}
+        explains what drives the price.
+      </>
+    ),
+  },
+  {
+    title: "How long does it take to build custom software or an MVP?",
+    text: "A focused first version is usually a matter of weeks, and a larger system a matter of months. The timeline is part of the written scope, so it is agreed before the build starts.",
+  },
+  {
+    title: "Should I build a custom CRM or use HubSpot or Zoho?",
+    text: "If an off-the-shelf CRM fits your sales process, use it. A custom CRM makes sense when your workflow does not fit, or seat fees outgrow the value. We will tell you which one we think fits.",
+    content: (
+      <>
+        If an off-the-shelf CRM fits your sales process, use it. A custom CRM
+        makes sense when your workflow does not fit, or seat fees outgrow the
+        value. We compare both in{" "}
+        {guide("custom-crm-vs-off-the-shelf", "custom CRM vs. off-the-shelf")}, and
+        we will tell you which one we think fits.
+      </>
+    ),
+  },
+  {
+    title: "Can you build an online store without Shopify fees?",
+    text: "Yes. We build, host and manage custom online stores as one service, so there is no separate platform subscription or paid theme. Payment providers and running costs are agreed in the scope.",
+    content: (
+      <>
+        Yes. We build, host and manage custom online stores as one service, so
+        there is no separate platform subscription or paid theme. Payment
+        providers and running costs are agreed in the scope. See{" "}
+        {guide("hosted-store-vs-ecommerce-platform", "hosted store vs. an e-commerce platform")}.
+      </>
+    ),
+  },
+  {
+    title: "Who owns the code, domain and data?",
+    text: "Ownership of the source code, domain and data is set out in the project agreement before work starts, so there are no surprises at handover.",
+  },
+  {
+    title: "Do you work with clients outside Pakistan?",
+    text: "Yes. We work remotely, with calls, reviews and handover arranged across time zones. Payment and contract terms are agreed in the written scope.",
+  },
+  {
+    title: "What do you need from me to get started?",
+    text: "A few lines on the problem, who it affects and the tools you use today. A deadline or budget range helps, but it is not required for the first conversation.",
+  },
+  {
+    title: "What happens after launch?",
+    text: "Support, hosting and maintenance terms are agreed in writing before launch. Many projects continue with small improvements based on real feedback.",
+  },
+  {
+    title: "Do I have to hire Neuctra to use one of its products?",
+    text: `No. ${productNames} each have their own website, documentation and sign-up, and you can use them on their own.`,
   },
   {
     title: "What is Neuctra Lab?",
-    content:
-      "Neuctra Lab is the educational platform within Neuctra. It teaches technology, software development, and business problem-solving through practical education and product-driven learning.",
+    text: "Neuctra Lab is our education platform. It explains software development, product building and business technology through practical tutorials published on YouTube.",
   },
-  {
-    title: "What products does Neuctra offer?",
-    content: productFaqAnswer,
-  },
-  {
-    title: "What kinds of services does Neuctra provide?",
-    content:
-      "Neuctra helps clients with custom software development, SaaS products, web applications, internal systems, and tailored technology solutions built around real business needs.",
-  },
-];
+].map((item) => ({ ...item, content: item.content ?? item.text }));
 
-const faqSchema = {
+const pageSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
       "@id": "https://neuctra.com/#webpage",
       url: "https://neuctra.com/",
-      name: "Neuctra | Software Products and Technology Solutions",
-      description:
-        "Neuctra builds practical software products and custom technology solutions for businesses, founders, developers, and everyday users.",
+      name: "Neuctra | Custom Software, CRM & POS Development",
+      description: DESCRIPTION,
       isPartOf: { "@id": "https://neuctra.com/#website" },
-      inLanguage: "en",
       about: { "@id": "https://neuctra.com/#organization" },
+      inLanguage: "en",
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://neuctra.com/#studio",
+      name: "Neuctra",
+      url: "https://neuctra.com/",
+      image: "https://neuctra.com/logo.png",
+      email: "support@neuctra.com",
+      telephone: "+92 308 4615794",
+      parentOrganization: { "@id": "https://neuctra.com/#organization" },
+      areaServed: [{ "@type": "Country", name: "Pakistan" }, "Worldwide"],
+      knowsAbout: [
+        "Custom software development",
+        "Custom CRM development",
+        "POS system development",
+        "Business website development with CMS",
+        "E-commerce development",
+        "SaaS and MVP development",
+        "Workflow automation",
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Custom software services",
+        itemListElement: [
+          ["Custom CRM development", "custom-crm-development"],
+          ["POS system development", "pos-system-development"],
+          ["Business websites with CMS", "cms-business-website"],
+          ["Hosted e-commerce stores", "ecommerce-development"],
+          ["SaaS and MVP development", "custom-saas-development"],
+          ["Custom web application development", "custom-web-application-development"],
+          ["AI and workflow automation", "ai-automation"],
+        ].map(([name, slug]) => ({
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name,
+            url: `https://neuctra.com/services/${slug}`,
+          },
+        })),
+      },
     },
     {
       "@type": "FAQPage",
       "@id": "https://neuctra.com/#faq",
       isPartOf: { "@id": "https://neuctra.com/#webpage" },
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What is Neuctra?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Neuctra is a software products and technology solutions company building practical digital products and custom technology systems for real-world problems.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What does Neuctra Lab do?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Neuctra Lab teaches technology, software development, and business problem-solving through practical education and product-driven learning.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What products does Neuctra offer?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: productFaqAnswer,
-          },
-        },
-      ],
+      mainEntity: faqItems.map(({ title, text }) => ({
+        "@type": "Question",
+        name: title,
+        acceptedAnswer: { "@type": "Answer", text },
+      })),
     },
   ],
 };
 
-const LandingPage = () => {
+export default function LandingPage() {
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }}
       />
       <MotionPreferenceProvider>
         <HeroLanding />
-        <ScrollReveal
-          text="We build useful software, solve real-world problems, and share the knowledge that helps people turn technology into something meaningful."
-          highlight={["useful", "software,", "real-world", "problems,"]}
-        />
-        <EcosystemOverviewSection />
-        <ProductsSection />
-        <BrandMetricsSection />
-        <FeatureShowcaseSection />
-        <SolutionsSection />
-        <WhyNeuctra />
-        <ServicesSection />
+        <WaysToWork />
+        <ProblemsSection />
+        <ServicesDeck />
+        <ProductBento />
+        <LabSection />
         <ProcessSection />
-        <TestimonialsSection />
-        <CTASection />
-        <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
-          <div className="mb-10 text-center">
-            <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-primary">
-              FAQs
-            </p>
-            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-5xl">
-              Frequently asked questions
-            </h2>
-          </div>
-  
-          <div className="mx-auto max-w-4xl">
-            <Accordion itemClassName="bg-card!" items={faqItems} allowMultiple={false} />
-          </div>
-        </section>
-        <ContactSection />
+        <FaqSection items={faqItems.map(({ title, content }) => ({ title, content }))} />
+        <WhereWeWork />
+        <ClosingSection />
       </MotionPreferenceProvider>
     </>
   );
-};
-
-export default LandingPage;
+}

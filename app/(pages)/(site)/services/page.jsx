@@ -150,7 +150,6 @@ export default function ServicesPage() {
               key={title}
               className="group relative overflow-hidden rounded-[1.75rem] border border-border bg-card/80 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 sm:p-7"
             >
-              <div className="absolute -right-12 -top-12 h-32 w-32 rounded-full bg-primary/10 blur-3xl transition-all duration-300 group-hover:bg-primary/15" />
               <div className="relative">
                 <div className="mb-6 flex items-center justify-between">
                   <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-primary/20 bg-primary/10 text-primary shadow-[0_0_0_1px_rgba(0,194,20,0.04)]">

@@ -40,11 +40,11 @@ function AuthixDemo() {
 
 function UiDemo() {
   return (
-    <div className="flex flex-col gap-3 rounded-xl border border-border bg-background p-4 shadow-lg">
+    <div className="flex flex-col gap-3 rounded-xl border border-border bg-background p-4">
       <div className="flex items-center justify-between">
         <span className="text-xs font-medium text-secondary">Notifications</span>
         <span className="nx-toggle-track flex h-5 w-9 items-center rounded-full p-0.5">
-          <span className="nx-toggle-knob h-4 w-4 rounded-full bg-white shadow" />
+          <span className="nx-toggle-knob h-4 w-4 rounded-full bg-primary-foreground" />
         </span>
       </div>
       <span className="h-8 rounded-md border border-border bg-card" />
@@ -59,7 +59,7 @@ function NotlixDemo() {
   const tasks = ["Plan the week", "Save the receipt", "Renew the domain"];
 
   return (
-    <ul className="flex flex-col gap-2.5 rounded-xl border border-border bg-background p-4 shadow-lg">
+    <ul className="flex flex-col gap-2.5 rounded-xl border border-border bg-background p-4">
       {tasks.map((task, index) => {
         const style = { animationDelay: `${index * 1.1}s` };
 
@@ -77,7 +77,7 @@ function NotlixDemo() {
               {task}
               <span
                 style={style}
-                className="nx-task-strike absolute inset-x-0 top-1/2 h-px bg-secondary"
+                className="nx-task-strike absolute inset-x-0 top-1/2 h-px bg-muted-foreground"
               />
             </span>
           </li>
@@ -89,7 +89,7 @@ function NotlixDemo() {
 
 function ToolsDemo() {
   return (
-    <div className="relative h-32 rounded-xl border border-border bg-background font-mono text-[11px] leading-5 shadow-lg">
+    <div className="relative h-32 rounded-xl border border-border bg-background font-mono text-[11px] leading-5">
       <span className="absolute right-3 top-2 font-sans text-[10px] font-semibold text-primary">
         Format
       </span>
@@ -105,7 +105,7 @@ function ToolsDemo() {
 
 function MailerDemo() {
   return (
-    <div className="w-full max-w-xs rounded-xl border border-border bg-background p-4 shadow-lg">
+    <div className="w-full max-w-xs rounded-xl border border-border bg-background p-4">
       <div className="mb-4 flex items-center gap-3">
         <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary">
           <Mail size={18} />
@@ -128,7 +128,7 @@ function MailerDemo() {
 
 function FinanceDemo() {
   return (
-    <div className="w-full max-w-xs rounded-xl border border-border bg-background p-4 shadow-lg">
+    <div className="w-full max-w-xs rounded-xl border border-border bg-background p-4">
       <div className="mb-4 flex items-center gap-3">
         <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary">
           <Wallet size={18} />

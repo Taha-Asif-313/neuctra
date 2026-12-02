@@ -12,7 +12,7 @@ export default function TermsPage() {
     <div className="min-h-screen bg-background text-foreground">
       
       {/* Top Banner */}
-      <div className="border-b border-border bg-background/80 backdrop-blur">
+      <div className="border-b border-border bg-background">
         <div className="max-w-6xl mx-auto px-6 py-8 md:py-16">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             Terms of Service

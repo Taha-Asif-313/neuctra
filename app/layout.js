@@ -1,6 +1,6 @@
 import { Toaster } from "react-hot-toast";
 import "./globals.css";
-import { Poppins } from "next/font/google";
+import { Manrope } from "next/font/google";
 import { ThemeProvider } from "@/app/contexts/ThemeContext";
 
 export const metadata = {
@@ -32,10 +32,10 @@ export const metadata = {
   robots: { index: true, follow: true },
 };
 
-const poppins = Poppins({
+const manrope = Manrope({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-poppins",
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-manrope",
 });
 
 const themeScript = `
@@ -58,7 +58,7 @@ export default function RootLayout({ children }) {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
 
-      <body className={`${poppins.className} antialiased`}>
+      <body className={`${manrope.className} ${manrope.variable} antialiased`}>
         <ThemeProvider>{children}</ThemeProvider>
 
         <Toaster />
