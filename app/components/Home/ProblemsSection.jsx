@@ -28,15 +28,15 @@ const PROBLEMS = [
   {
     icon: Users,
     problem: "Leads and follow-ups live in spreadsheets, WhatsApp and inboxes.",
-    answer: "A CRM shaped around how your team sells, with records, owners and reminders.",
-    link: "Custom CRM development",
+    answer: "The CRM in Neuctra BMS: leads, owners and reminders on the same records as your sales and invoices.",
+    link: "CRM in Neuctra BMS",
     href: "/services/custom-crm-development",
   },
   {
     icon: Receipt,
     problem: "Sales and stock are still tracked by hand at the counter.",
-    answer: "A POS for your restaurant, shop or stall, scoped to your devices and order flow.",
-    link: "POS system development",
+    answer: "The POS in Neuctra BMS, set up for your restaurant, shop or stall. Every sale updates stock and books by itself.",
+    link: "POS in Neuctra BMS",
     href: "/services/pos-system-development",
   },
   {
@@ -56,9 +56,9 @@ const PROBLEMS = [
   {
     icon: Network,
     problem: "The business runs on a patchwork of tools that do not talk to each other.",
-    answer: "A web application or internal system that replaces the patchwork.",
-    link: "Custom web applications",
-    href: "/services/custom-web-application-development",
+    answer: "Neuctra BMS: CRM, POS, stock, orders and finance in one system, set up around how you work.",
+    link: "CRM, POS and ERP in one system",
+    href: "/services/business-management-system",
   },
   {
     icon: Timer,
@@ -104,13 +104,15 @@ export default function ProblemsSection() {
                 &ldquo;{item.problem}&rdquo;
               </span>
               <span className="t-small mt-2 text-secondary">{item.answer}</span>
-              <span className="t-small mt-auto inline-flex min-h-11 items-center gap-1.5 pt-4 font-semibold text-foreground">
-                {item.link}
-                <ArrowRight
-                  size={15}
-                  aria-hidden="true"
-                  className="text-primary transition-transform duration-200 group-hover:translate-x-1"
-                />
+              <span className="t-small mt-auto flex min-h-11 items-center pt-4 font-semibold text-foreground">
+                <span>
+                  {item.link}
+                  <ArrowRight
+                    size={15}
+                    aria-hidden="true"
+                    className="ml-1.5 inline-block align-[-2px] text-primary transition-transform duration-200 group-hover:translate-x-1"
+                  />
+                </span>
               </span>
             </Link>
             </CardBody>

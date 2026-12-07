@@ -130,7 +130,7 @@ export default function Footer() {
 
         <div className="flex flex-col gap-2 border-t border-border py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} Neuctra. All rights reserved.</p>
-          <p>Custom software, CRM, POS and SaaS development.</p>
+          <p>Custom software and SaaS development, plus CRM, POS and ERP in one with Neuctra BMS.</p>
         </div>
       </div>
     </footer>

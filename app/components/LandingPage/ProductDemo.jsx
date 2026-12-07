@@ -149,7 +149,36 @@ function FinanceDemo() {
   );
 }
 
+/** One sale lands once and every connected area picks it up. */
+function BmsDemo() {
+  const areas = ["Stock", "Orders", "Books", "Customers"];
+
+  return (
+    <div className="flex w-full max-w-xs flex-col items-center gap-3">
+      <FlowNode emphasized>New sale</FlowNode>
+      <span className="h-5 w-0.5 rounded-full bg-primary/50" />
+      <div className="grid w-full grid-cols-2 gap-2 rounded-xl border border-border bg-background p-3">
+        {areas.map((area, index) => (
+          <span
+            key={area}
+            className="flex items-center gap-2 rounded-lg border border-border bg-card px-2.5 py-2 text-[10px] font-medium text-secondary"
+          >
+            <span
+              style={{ animationDelay: `${index * 0.6}s` }}
+              className="nx-task-tick flex h-4 w-4 shrink-0 items-center justify-center rounded bg-primary text-primary-foreground"
+            >
+              <Check size={10} />
+            </span>
+            {area} updated
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 const DEMOS = {
+  "Neuctra BMS": BmsDemo,
   "Neuctra Authix": AuthixDemo,
   "Neuctra UI": UiDemo,
   "Neuctra Notlix": NotlixDemo,

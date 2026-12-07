@@ -13,7 +13,7 @@ export default function FaqSection({ items }) {
     <Section panel id="faq" labelledBy="faq-heading">
       <SectionHeader
         id="faq-heading"
-        index="07"
+        index="08"
         label="FAQ"
         title={
           <>

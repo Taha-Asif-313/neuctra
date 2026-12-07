@@ -39,7 +39,7 @@ export default function ProcessSection() {
     <Section id="process" labelledBy="process-heading">
       <SectionHeader
         id="process-heading"
-        index="06"
+        index="07"
         label="How a project works"
         title={
           <>

@@ -22,14 +22,16 @@ const product = (name, label) => ({
 });
 
 export const HUB_NODES = [
+  // First so it spans the full width on phones, leaving the rest in even pairs.
+  { id: "bms", side: "bottom", x: 600, d: "M600 294 V446", wide: true, ...product("Neuctra BMS", "CRM, POS & ERP in one") },
   { id: "authix", side: "left", y: 90, d: "M536 202 H470 L358 90 H262", ...product("Neuctra Authix", "Sign-in & user data") },
   { id: "ui", side: "left", y: 230, d: "M536 230 H262", ...product("Neuctra UI", "UI components") },
   { id: "notlix", side: "left", y: 370, d: "M536 258 H470 L358 370 H262", ...product("Neuctra Notlix", "Planning & notes") },
   { id: "mailer", side: "right", y: 90, d: "M664 202 H730 L842 90 H938", ...product("Neuctra Mailer", "Email delivery") },
   { id: "finance", side: "right", y: 230, d: "M664 230 H938", ...product("Neuctra Finance", "Team spending") },
   { id: "tools", side: "right", y: 370, d: "M664 258 H730 L842 370 H938", ...product("Neuctra Tools", "Online utilities") },
-  { id: "services", side: "bottom", x: 470, d: "M580 294 V330 L470 440 V446", title: "Custom builds", label: "Websites, CRM & POS", icon: Code2, href: "/services" },
-  { id: "lab", side: "bottom", x: 730, d: "M620 294 V330 L730 440 V446", title: "Neuctra Lab", label: "YouTube tutorials", icon: GraduationCap, href: "/neuctra-lab" },
+  { id: "services", side: "bottom", x: 340, d: "M580 294 V320 L470 430 H340 V446", title: "Custom builds", label: "Websites, stores & apps", icon: Code2, href: "/services" },
+  { id: "lab", side: "bottom", x: 860, d: "M620 294 V320 L730 430 H860 V446", title: "Neuctra Lab", label: "YouTube tutorials", icon: GraduationCap, href: "/neuctra-lab" },
 ];
 
 // Short dead-end traces above the chip: texture that reads as a circuit board.
@@ -115,13 +117,13 @@ export function CircuitHub({ activeId, onActivate }) {
   );
 }
 
-/** The hero's products and services as a card grid: 2 columns on phones, 4 from sm up. */
+/** The hero's products and services as a card grid: 2 columns on phones, 3 from sm up. */
 export function CircuitHubCompact({ activeId, onActivate }) {
   return (
     <div className="mx-auto w-full max-w-5xl">
-      <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
+      <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3">
         {HUB_NODES.map((node) => (
-          <li key={node.id} className="min-w-0">
+          <li key={node.id} className={`min-w-0 ${node.wide ? "col-span-2 sm:col-span-1" : ""}`}>
             <NodeCard
               node={node}
               active={node.id === activeId}

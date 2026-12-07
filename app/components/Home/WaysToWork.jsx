@@ -3,17 +3,18 @@ import CtaLink from "@/app/components/Home/CtaLink";
 import { Reveal } from "@/app/components/Home/Motion";
 import { Card, CardBody } from "@neuctra/ui";
 import { Mark, Section, SectionHeader } from "@/app/components/Home/Surface";
-import products from "@/app/data/products";
+import products, { productCountWord } from "@/app/data/products";
 
 const STUDIO = [
   "Business websites with an admin panel",
-  "Custom CRMs and internal tools",
-  "POS systems and hosted online stores",
+  "CRM, POS and ERP in one, with Neuctra BMS",
+  "Hosted online stores and internal tools",
   "SaaS MVPs, web apps and automation",
 ];
 
 // Short labels so every product row is one line of name, one of label.
 const SHORT = {
+  BMS: "CRM, POS & ERP in one",
   Authix: "Sign-in & user data",
   UI: "UI components",
   Notlix: "Planning & notes",
@@ -75,7 +76,7 @@ export default function WaysToWork() {
           <p className="t-label text-primary">For developers and teams</p>
           <h3 className="t-h3 mt-4 text-foreground">Use our products today</h3>
           <p className="t-body mt-3 max-w-[46ch] text-secondary">
-            Six products with their own sites, docs and sign-up. No contract,
+            <span className="capitalize">{productCountWord}</span> products with their own sites, docs and sign-up. No contract,
             no sales call, and no need to hire us.
           </p>
 

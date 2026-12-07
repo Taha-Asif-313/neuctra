@@ -40,7 +40,7 @@ export default function WhereWeWork() {
     <Section labelledBy="where-heading">
       <div className="grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
         <div className="lg:col-span-6">
-          <Eyebrow index="08">Where we work</Eyebrow>
+          <Eyebrow index="09">Where we work</Eyebrow>
           <KineticHeading id="where-heading" className="t-h2 mt-5 text-foreground">
             A software company in Pakistan, <Mark>working with clients worldwide</Mark>
           </KineticHeading>

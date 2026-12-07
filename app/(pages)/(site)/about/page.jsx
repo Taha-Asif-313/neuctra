@@ -1,4 +1,5 @@
 import { Accordion } from "@neuctra/ui";
+import products from "@/app/data/products";
 import {
   Code,
   Cloud,
@@ -66,7 +67,7 @@ const faqItems = [
   {
     title: "What products are part of the ecosystem?",
     content:
-      "The current catalog includes Authix, UI, Notlix, Tools, Mailer, and Finance, each serving a distinct software or business need.",
+      `The current catalog includes ${products.map((p) => p.name.replace(/^Neuctra /, "")).join(", ")}, each serving a distinct software or business need.`,
   },
   {
     title: "What services does Neuctra provide?",
@@ -127,7 +128,7 @@ const AboutPage = () => {
               <p className="mb-2 text-xs uppercase tracking-[0.18em] text-primary">Products & services</p>
               <h3 className="mb-2 text-xl font-semibold">Built to solve problems</h3>
               <p className="text-sm leading-7 text-secondary">
-                The ecosystem includes Authix, UI, Notlix, Tools, and future products alongside custom SaaS and web application services.
+                The ecosystem includes BMS, Authix, UI, Notlix, Tools, and future products alongside custom SaaS and web application services.
               </p>
             </div>
           </div>

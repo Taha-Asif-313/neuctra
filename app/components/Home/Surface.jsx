@@ -56,27 +56,25 @@ export function Section({ id, labelledBy, panel = false, className = "", childre
 }
 
 /**
- * The one heading pattern for every section, in this order:
- * numbered label → H2 → intro (beside the H2 from lg up) → optional action.
+ * The one heading pattern for every section, stacked in a single column:
+ * numbered label → H2 → intro → optional action.
  */
 export function SectionHeader({ id, index, label, title, intro, action, tone = "default" }) {
   const muted = tone === "inverse" ? "text-ink-foreground/85" : "text-secondary";
   return (
-    <header className="grid gap-x-12 gap-y-6 lg:grid-cols-12 lg:items-end">
-      <div className="lg:col-span-7">
-        <Reveal y={12}>
-          <Eyebrow index={index} tone={tone}>
-            {label}
-          </Eyebrow>
-        </Reveal>
-        <KineticHeading id={id} className="t-h2 mt-5">
-          {title}
-        </KineticHeading>
-      </div>
+    <header className="max-w-3xl">
+      <Reveal y={12}>
+        <Eyebrow index={index} tone={tone}>
+          {label}
+        </Eyebrow>
+      </Reveal>
+      <KineticHeading id={id} className="t-h2 mt-5">
+        {title}
+      </KineticHeading>
       {(intro || action) && (
-        <Reveal delay={0.15} className="lg:col-span-5 lg:pb-1">
-          {intro && <p className={`t-lead max-w-[52ch] ${muted}`}>{intro}</p>}
-          {action && <div className="mt-5">{action}</div>}
+        <Reveal delay={0.15}>
+          {intro && <p className={`t-lead mt-6 max-w-[60ch] ${muted}`}>{intro}</p>}
+          {action && <div className="mt-6">{action}</div>}
         </Reveal>
       )}
     </header>

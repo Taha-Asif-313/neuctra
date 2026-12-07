@@ -10,8 +10,7 @@ const chips = (labels) => labels.map((label) => ({ value: label, label }));
 
 const PROJECT_TYPES = chips([
   "Website with CMS",
-  "CRM",
-  "POS",
+  "CRM, POS or ERP (Neuctra BMS)",
   "Online store",
   "SaaS or MVP",
   "Automation",

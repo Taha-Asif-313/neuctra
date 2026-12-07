@@ -166,6 +166,18 @@ img {
   color: var(--foreground);
 }
 
+/* Keyboard focus and form controls carry the brand green everywhere,
+   including links that do not set their own focus style. */
+:root {
+  caret-color: var(--primary);
+  accent-color: var(--primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
 section {
   scroll-margin-top: 6rem;
 }

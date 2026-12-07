@@ -54,8 +54,8 @@ export default function ContactForm() {
           <option value="">Select a project type (optional)</option>
           <option>Custom SaaS or web application</option>
           <option>Business website or CMS</option>
-          <option>CRM or sales workflow</option>
-          <option>POS or e-commerce</option>
+          <option>CRM, POS or ERP (Neuctra BMS)</option>
+          <option>E-commerce store</option>
           <option>Frontend or product UX</option>
           <option>AI or workflow automation</option>
           <option>Other / not sure yet</option>

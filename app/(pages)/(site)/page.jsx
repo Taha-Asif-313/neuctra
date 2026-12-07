@@ -3,6 +3,7 @@ import HeroLanding from "@/app/components/LandingPage/HeroLanding";
 import WaysToWork from "@/app/components/Home/WaysToWork";
 import ProblemsSection from "@/app/components/Home/ProblemsSection";
 import ServicesDeck from "@/app/components/Home/ServicesDeck";
+import BmsSection from "@/app/components/Home/BmsSection";
 import ProductBento from "@/app/components/Home/ProductBento";
 import ProcessSection from "@/app/components/Home/ProcessSection";
 import LabSection from "@/app/components/Home/LabSection";
@@ -13,14 +14,14 @@ import { MotionPreferenceProvider } from "@/app/components/patterns/MotionPrefer
 import products from "@/app/data/products";
 
 const DESCRIPTION =
-  "Neuctra builds custom software, CRMs, POS systems, business websites and SaaS MVPs for businesses in Pakistan and worldwide, plus products for developers.";
+  "Neuctra sets up Neuctra BMS as your CRM, POS and ERP in one system, and builds custom software, business websites and SaaS MVPs for businesses in Pakistan and worldwide.";
 
 export const metadata = {
-  title: { absolute: "Neuctra | Custom Software, CRM & POS Development" },
+  title: { absolute: "Neuctra | Custom Software and CRM, POS & ERP in One" },
   description: DESCRIPTION,
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Neuctra | Custom Software, CRM & POS Development",
+    title: "Neuctra | Custom Software and CRM, POS & ERP in One",
     description: DESCRIPTION,
     url: "https://neuctra.com/",
   },
@@ -59,15 +60,22 @@ const faqItems = [
     text: "A focused first version is usually a matter of weeks, and a larger system a matter of months. The timeline is part of the written scope, so it is agreed before the build starts.",
   },
   {
-    title: "Should I build a custom CRM or use HubSpot or Zoho?",
-    text: "If an off-the-shelf CRM fits your sales process, use it. A custom CRM makes sense when your workflow does not fit, or seat fees outgrow the value. We will tell you which one we think fits.",
+    title: "Do I need a separate CRM, POS and ERP?",
+    text: "Usually not. Neuctra BMS covers CRM, point of sale, stock, orders, team and finance in one system with one set of records, so we set that up around your workflow instead of building separate tools. If a tool you already use fits well, we will say so.",
     content: (
       <>
-        If an off-the-shelf CRM fits your sales process, use it. A custom CRM
-        makes sense when your workflow does not fit, or seat fees outgrow the
-        value. We compare both in{" "}
-        {guide("custom-crm-vs-off-the-shelf", "custom CRM vs. off-the-shelf")}, and
-        we will tell you which one we think fits.
+        Usually not. Neuctra BMS covers CRM, point of sale, stock, orders, team
+        and finance in one system with one set of records, so we{" "}
+        <Link
+          href="/services/business-management-system"
+          className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-primary"
+        >
+          set that up around your workflow
+        </Link>{" "}
+        instead of building separate tools. If a tool you already use fits
+        well, we will say so. Our guide on{" "}
+        {guide("custom-crm-vs-off-the-shelf", "custom CRM vs. off-the-shelf")}{" "}
+        covers the trade-offs.
       </>
     ),
   },
@@ -116,7 +124,7 @@ const pageSchema = {
       "@type": "WebPage",
       "@id": "https://neuctra.com/#webpage",
       url: "https://neuctra.com/",
-      name: "Neuctra | Custom Software, CRM & POS Development",
+      name: "Neuctra | Custom Software and CRM, POS & ERP in One",
       description: DESCRIPTION,
       isPartOf: { "@id": "https://neuctra.com/#website" },
       about: { "@id": "https://neuctra.com/#organization" },
@@ -134,8 +142,9 @@ const pageSchema = {
       areaServed: [{ "@type": "Country", name: "Pakistan" }, "Worldwide"],
       knowsAbout: [
         "Custom software development",
-        "Custom CRM development",
-        "POS system development",
+        "Neuctra BMS: CRM, POS and ERP in one system",
+        "CRM setup",
+        "POS system setup",
         "Business website development with CMS",
         "E-commerce development",
         "SaaS and MVP development",
@@ -145,8 +154,9 @@ const pageSchema = {
         "@type": "OfferCatalog",
         name: "Custom software services",
         itemListElement: [
-          ["Custom CRM development", "custom-crm-development"],
-          ["POS system development", "pos-system-development"],
+          ["CRM, POS and ERP with Neuctra BMS", "business-management-system"],
+          ["CRM in Neuctra BMS", "custom-crm-development"],
+          ["POS in Neuctra BMS", "pos-system-development"],
           ["Business websites with CMS", "cms-business-website"],
           ["Hosted e-commerce stores", "ecommerce-development"],
           ["SaaS and MVP development", "custom-saas-development"],
@@ -186,6 +196,7 @@ export default function LandingPage() {
         <HeroLanding />
         <WaysToWork />
         <ProblemsSection />
+        <BmsSection />
         <ServicesDeck />
         <ProductBento />
         <LabSection />

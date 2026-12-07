@@ -27,7 +27,7 @@ const insights = [
       ["What should I prepare before talking to a developer?", "Map how a lead becomes a customer, what information must be captured, who owns each step, which reports are useful, and which current systems hold the data."],
     ],
     related: "/services/custom-crm-development",
-    relatedLabel: "Custom CRM development",
+    relatedLabel: "CRM in Neuctra BMS",
   },
   {
     slug: "choose-pos-system-small-business",
@@ -42,7 +42,7 @@ const insights = [
       ["Compare total ownership", "Include subscription or build cost, devices, payment fees, setup, training, data export, support, and future changes. A custom POS should be considered only when the workflow benefits justify its implementation and maintenance."],
     ],
     related: "/services/pos-system-development",
-    relatedLabel: "POS system development",
+    relatedLabel: "POS in Neuctra BMS",
   },
   {
     slug: "hosted-store-vs-ecommerce-platform",

@@ -3,9 +3,9 @@ import { ArrowUpRight } from "lucide-react";
 import products from "@/app/data/products";
 
 export const metadata = {
-  title: "Software Products: Identity, Productivity & Business Tools",
+  title: "Software Products: Business Management, Identity & Productivity",
   description:
-    "Discover Neuctra products for identity, design systems, productivity, email, and business finance. Build and work with practical software for modern teams.",
+    "Discover Neuctra products for business management, identity, design systems, productivity, email, and business finance. Build and work with practical software for modern teams.",
   alternates: {
     canonical: "/products",
   },
@@ -178,6 +178,15 @@ export default function ProductsPage() {
                   </p>
                   <p className="text-sm text-foreground">{product.focus}</p>
                 </div>
+
+                {product.vision && (
+                  <div className="mt-5">
+                    <p className="mb-1 text-sm font-semibold capitalize text-accent-foreground">
+                      Where it&apos;s heading
+                    </p>
+                    <p className="text-sm text-secondary">{product.vision}</p>
+                  </div>
+                )}
 
                 {/* Actions */}
                 <div className="mt-auto flex items-center justify-between gap-4 pt-8">

@@ -10,7 +10,7 @@ export const metadata = {
     template: "%s | Neuctra",
   },
   description:
-    "Neuctra builds software products and custom websites, SaaS, CRM, POS, e-commerce, and workflow solutions for businesses and product teams.",
+    "Neuctra builds software products, including Neuctra BMS for CRM, POS and ERP in one system, plus custom websites, SaaS, e-commerce and workflow solutions for businesses and product teams.",
   applicationName: "Neuctra",
   openGraph: {
     type: "website",

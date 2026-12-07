@@ -1,18 +1,16 @@
 import {
   BarChart3,
+  Boxes,
   CalendarCheck,
   Globe,
   LayoutDashboard,
-  Receipt,
   Rocket,
   ShoppingBag,
-  Users,
   Workflow,
 } from "lucide-react";
 
 const ITEMS = [
-  { icon: Users, label: "Custom CRMs" },
-  { icon: Receipt, label: "POS systems" },
+  { icon: Boxes, label: "CRM, POS & ERP in Neuctra BMS" },
   { icon: Globe, label: "Websites with CMS" },
   { icon: ShoppingBag, label: "Online stores" },
   { icon: Rocket, label: "SaaS MVPs" },

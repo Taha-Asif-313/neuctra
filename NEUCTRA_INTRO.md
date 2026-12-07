@@ -28,10 +28,11 @@ These areas support one another, but they have different purposes. Products are 
 
 ## 3. Neuctra's Products
 
-The current main-site catalog is defined in `app/data/products.js`. It lists six products. Availability, functionality, and product terms can change, so each product's own website is the best place to confirm current details.
+The current main-site catalog is defined in `app/data/products.js`. It lists seven products. Availability, functionality, and product terms can change, so each product's own website is the best place to confirm current details.
 
 | Product | Area | What it is for | Website |
 | --- | --- | --- | --- |
+| Neuctra BMS | Business management system | Running a whole business (selling, stock, orders, customers, marketing, team and money) from one shared set of records | [bms.neuctra.com](https://bms.neuctra.com) |
 | Neuctra Authix | Identity infrastructure | Authentication, user identity, and application data foundations for software products | [authix.neuctra.com](https://authix.neuctra.com) |
 | Neuctra UI | Design system | Reusable interface components and patterns for dashboards, forms, and web applications | [ui.neuctra.com](https://ui.neuctra.com) |
 | Neuctra Notlix | Productivity and life OS | Personal planning, notes, memory, and digital-life organization | [notlix.neuctra.com](https://notlix.neuctra.com) |
@@ -75,6 +76,12 @@ Neuctra Finance is presented as a business-finance product for managing team spe
 
 Because financial products and account availability can depend on region, partners, and regulatory requirements, users should check the current product site for eligibility, supported locations, fees, account terms, and feature availability.
 
+### 3.7 Neuctra BMS
+
+Neuctra BMS (Business Management System) gives a business one system and one set of records for the counter, website, online store, warehouse, marketing, team and money. A product, customer or sale is entered once and every connected area of the business sees it.
+
+Its long-term direction is to keep bringing modern business practice into that one system (more automation, deeper connections to the tools businesses already use, and smarter insight from their own data), delivered as updates so a business can grow without switching software. Because BMS changes often, its current workspaces, integrations and figures are documented on [bms.neuctra.com](https://bms.neuctra.com) rather than here.
+
 ### Product portfolio principles
 
 - Each product has a distinct purpose and audience under the Neuctra parent brand.
@@ -92,31 +99,27 @@ The goal is to address the underlying workflow or customer problem, not to add t
 
 Neuctra builds business websites with an administration experience for managing content such as pages, posts, and images. This is intended for organizations that want to keep their public website updated without asking a developer to make every content change.
 
-### 4.2 CRM systems
+### 4.2 CRM, POS and ERP with Neuctra BMS
 
-Custom CRM work can centralize customer records, leads, follow-ups, and sales workflows in a system shaped around how a business manages relationships. The exact modules and integrations depend on the client's process.
+Neuctra no longer builds a separate CRM, POS and back office for each client. It sets up Neuctra BMS, which covers customer management, point of sale, stock, orders, team and finance in one system with one set of records, and tailors it to the client's workflow: roles, products, pipelines, forms, reports, data import and connections to the client's website and tools. Work beyond what Neuctra BMS supports is scoped separately.
 
 ### 4.3 Custom SaaS products and web applications
 
 Neuctra can help founders and organizations turn product ideas into MVPs and fuller web application experiences. Work may include product flows, user interfaces, application behavior, and the systems needed to support the agreed use case.
 
-### 4.4 POS systems
-
-The services page describes point-of-sale systems tailored to different selling contexts, including restaurants, online sellers, cash-and-carry shops, and small stalls. The system's inventory, checkout, reporting, device, and payment requirements need to be scoped for each business.
-
-### 4.5 Hosted e-commerce stores and management
+### 4.4 Hosted e-commerce stores and management
 
 Neuctra offers custom-designed online stores that it builds, hosts, and manages as an integrated service. The page positions this as an alternative to assembling a store from a separate platform subscription and paid custom theme. Hosting arrangements, payment providers, operational responsibilities, and costs should be confirmed in the project scope.
 
-### 4.6 Frontend systems and product UX
+### 4.5 Frontend systems and product UX
 
 Neuctra designs and develops interfaces, reusable patterns, dashboards, forms, and product experiences intended to make software clearer to use and easier to extend.
 
-### 4.7 AI, automation, and workflow tooling
+### 4.6 AI, automation, and workflow tooling
 
 Neuctra can explore practical AI integrations, automation, and workflow tools where they reduce repetitive work or help a team operate more effectively. The technology should fit the problem; a project should not promise AI outcomes before feasibility, data needs, and limitations are understood.
 
-### 4.8 Other custom technology work
+### 4.7 Other custom technology work
 
 The broader company site also describes custom software development, APIs, internal systems, dashboards, integrations, and tailored technology solutions. These are project capabilities, not a promise that every request is a standard package. Neuctra should confirm feasibility and scope during discovery.
 
@@ -127,9 +130,9 @@ The following are examples of problems that map to the services and product area
 | Problem a person or business may face | Possible Neuctra direction |
 | --- | --- |
 | A business website is difficult to update | CMS-managed website with an admin panel |
-| Customer and lead information is spread across tools | CRM shaped around records, follow-ups, and sales workflows |
+| Customer and lead information is spread across tools | The CRM in Neuctra BMS, sharing records with sales and invoices |
 | A product idea needs a first usable version | MVP or custom web application development |
-| Sales operations rely on manual checkout or record keeping | A tailored POS workflow, subject to operational requirements |
+| Sales operations rely on manual checkout or record keeping | The POS in Neuctra BMS, where each sale updates stock and books |
 | A business wants to sell online with managed technical setup | Hosted e-commerce store and agreed management services |
 | An application team repeats common identity or interface work | Authix or Neuctra UI, where their current features fit |
 | Email sending and subscriber communication are disconnected | Neuctra Mailer, subject to current product support |
@@ -179,7 +182,7 @@ Neuctra builds products and client solutions; Neuctra Lab shares the knowledge a
 - **Services** address a client's specific workflows and requirements through a scoped engagement.
 - **Lab** teaches concepts and methods that help people become more capable technology users and builders.
 
-For example, a developer might learn about application identity through Lab content, use Authix if its current offering fits, or hire Neuctra to build a larger custom application. A retailer might commission a POS or e-commerce solution, while someone who wants to learn how such systems work can explore educational content.
+For example, a developer might learn about application identity through Lab content, use Authix if its current offering fits, or hire Neuctra to build a larger custom application. A retailer might run its counter, stock and books on Neuctra BMS or commission an e-commerce store, while someone who wants to learn how such systems work can explore educational content.
 
 ## 9. Brand and Communication Guidance
 
@@ -231,4 +234,4 @@ Other details, such as precise product features, operational status, plans, and 
 
 ## 13. Summary
 
-Neuctra is a parent technology company with three connected areas: **software products, custom business solutions, and practical technology education through Neuctra Lab**. It builds products such as Authix, Neuctra UI, Notlix, Tools, Mailer, and Finance; helps clients develop websites, applications, CRM and POS systems, e-commerce stores, and workflow tools; and teaches people how to understand and apply technology. The common thread is practical problem-solving through software and learning.
+Neuctra is a parent technology company with three connected areas: **software products, custom business solutions, and practical technology education through Neuctra Lab**. It builds products such as Neuctra BMS, Authix, Neuctra UI, Notlix, Tools, Mailer, and Finance; sets up Neuctra BMS as clients' CRM, POS and ERP; helps clients develop websites, applications, e-commerce stores, and workflow tools; and teaches people how to understand and apply technology. The common thread is practical problem-solving through software and learning.

@@ -3,7 +3,7 @@ import ContactForm from "./ContactForm";
 export const metadata = {
   title: "Discuss a Custom Software Project",
   description:
-    "Tell Neuctra about your business challenge, SaaS idea, website, CRM, POS, e-commerce, or automation project and discuss next steps.",
+    "Tell Neuctra about your business challenge, SaaS idea, website, e-commerce, Neuctra BMS (CRM, POS and ERP), or automation project and discuss next steps.",
   alternates: { canonical: "/contact" },
 };
 

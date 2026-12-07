@@ -31,7 +31,7 @@ export default function PricingPage() {
 
         <article className="rounded-3xl border border-border bg-card/70 p-6 sm:p-8">
           <h2 className="text-2xl font-semibold">Custom projects</h2>
-          <p className="mt-3 text-sm leading-7 text-secondary">Website, SaaS, CRM, POS, e-commerce, and automation projects are scoped around your requirements. Share your goals, must-have workflows, timeline, and constraints to discuss an estimate.</p>
+          <p className="mt-3 text-sm leading-7 text-secondary">Website, SaaS, e-commerce, automation, and Neuctra BMS setup (CRM, POS and ERP) projects are scoped around your requirements. Share your goals, must-have workflows, timeline, and constraints to discuss an estimate.</p>
           <ul className="mt-6 space-y-3 text-sm leading-6 text-secondary">
             <li>Project scope and required workflows</li>
             <li>Integrations, hosting, and third-party services</li>

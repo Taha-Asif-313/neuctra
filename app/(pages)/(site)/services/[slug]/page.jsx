@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import seoServices from "@/app/data/seoServices";
 
 export function generateStaticParams() {
@@ -80,6 +80,11 @@ export default async function ServiceDetailPage({ params }) {
           <Link href="/contact" className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground">
             Discuss your project <ArrowRight className="h-4 w-4" />
           </Link>
+          {page.product && (
+            <a href={page.product.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-primary/40 px-6 py-3 text-sm font-semibold text-foreground hover:border-primary">
+              {page.product.label} <ArrowUpRight className="h-4 w-4 text-primary" />
+            </a>
+          )}
           <Link href="/services" className="inline-flex items-center rounded-full border border-border px-6 py-3 text-sm font-semibold text-foreground">All services</Link>
         </div>
       </header>

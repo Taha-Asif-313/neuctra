@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Check, CreditCard, FileText, Globe } from "lucide-react";
+import { ArrowRight, Check, CreditCard, FileText, Globe, ShoppingBag } from "lucide-react";
 import CtaLink from "@/app/components/Home/CtaLink";
 import { Reveal } from "@/app/components/Home/Motion";
 import { Card, CardBody, Tab, TabList, TabPanel, TabPanels, Tabs } from "@neuctra/ui";
@@ -18,22 +18,22 @@ const SERVICES = [
     Visual: CmsVisual,
   },
   {
-    id: "crm",
-    eyebrow: "CRM & internal tools",
-    link: "Custom CRM development",
-    href: "/services/custom-crm-development",
-    title: "Every lead and follow-up in one place.",
-    desc: "Customer records, deals and reminders shaped around how your team already sells, instead of a generic CRM you bend to fit.",
-    Visual: CrmVisual,
+    id: "bms",
+    eyebrow: "CRM, POS & ERP",
+    link: "CRM, POS and ERP with Neuctra BMS",
+    href: "/services/business-management-system",
+    title: "One system instead of three.",
+    desc: "No separate CRM, POS and back office that never agree. We set up Neuctra BMS for your business, so leads, counter sales, stock, orders, team and books share one set of records.",
+    Visual: PosVisual,
   },
   {
     id: "commerce",
-    eyebrow: "POS & e-commerce",
-    link: "POS and e-commerce development",
-    href: "/services/pos-system-development",
-    title: "Sell at the counter and online.",
-    desc: "Point-of-sale for restaurants, shops and market stalls, plus online stores we build, host and look after, with no separate store subscription or paid theme.",
-    Visual: PosVisual,
+    eyebrow: "Online stores",
+    link: "Hosted e-commerce stores",
+    href: "/services/ecommerce-development",
+    title: "Sell online without a platform fee.",
+    desc: "Online stores we build, host and look after, with no separate store subscription or paid theme. Connected to Neuctra BMS, your shop and your website share one stock count.",
+    Visual: StoreVisual,
   },
   {
     id: "saas",
@@ -51,7 +51,7 @@ export default function ServicesDeck() {
     <Section id="services" labelledBy="services-heading">
       <SectionHeader
         id="services-heading"
-        index="03"
+        index="04"
         label="What the studio builds"
         title={
           <>
@@ -196,30 +196,28 @@ function CmsVisual() {
   );
 }
 
-function CrmVisual() {
-  const lead = (name, note, extra = "") => (
-    <span className={`block rounded-md border border-border bg-card p-2 ${extra}`}>
-      <span className="block text-[11px] font-medium text-foreground">{name}</span>
-      <span className="block text-[10px] text-muted-foreground">{note}</span>
-    </span>
-  );
-
+function StoreVisual() {
   return (
-    <Panel className="grid grid-cols-3 gap-2 p-3">
-      <div className="space-y-2">
-        <p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">Lead</p>
-        {lead("Harbor Dental", "Call back Tue")}
-        {lead("Okra Kitchen", "Sent menu PDF")}
+    <Panel className="overflow-hidden">
+      <div className="flex items-center gap-3 border-b border-border p-3.5">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+          <ShoppingBag size={20} />
+        </span>
+        <span className="min-w-0">
+          <span className="block text-xs font-semibold text-foreground">Desk lamp</span>
+          <span className="block text-[11px] text-muted-foreground">$48.00</span>
+        </span>
+        <span className="relative ml-auto text-[10px] font-medium">
+          <span className="nx-swap-before absolute right-0 whitespace-nowrap text-secondary">12 in stock</span>
+          <span className="nx-swap-after whitespace-nowrap text-primary">11 in stock</span>
+        </span>
       </div>
-      <div className="space-y-2">
-        <p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">Proposal</p>
-        {lead("Lumen Studio", "Quote v2")}
-        <span className="nx-swap-before block">{lead("Fernway Co.", "Awaiting reply")}</span>
-      </div>
-      <div className="space-y-2">
-        <p className="text-[10px] font-semibold uppercase tracking-wide text-primary">Won</p>
-        <span className="nx-swap-after block">
-          {lead("Fernway Co.", "Signed today", "border-primary/50")}
+      <div className="p-3.5">
+        <span className="relative flex h-8 items-center justify-center overflow-hidden rounded-md bg-primary text-[11px] font-semibold text-primary-foreground">
+          <span className="nx-swap-before absolute">Add to cart</span>
+          <span className="nx-swap-after flex items-center gap-1">
+            <Check size={12} /> Ordered · shop shelf updated too
+          </span>
         </span>
       </div>
     </Panel>
@@ -256,7 +254,7 @@ function PosVisual() {
           <CreditCard size={13} /> Tap card to pay
         </span>
         <span className="nx-swap-after flex items-center gap-1.5 text-primary">
-          <Check size={13} /> Paid · stock updated
+          <Check size={13} /> Paid · stock & books updated
         </span>
       </span>
     </Panel>

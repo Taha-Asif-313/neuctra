@@ -35,7 +35,7 @@ export default function ClosingSection() {
       <div className="section-y mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <Eyebrow index="09">Your turn</Eyebrow>
+            <Eyebrow index="10">Your turn</Eyebrow>
             <KineticHeading id="closing-heading" className="t-h2 mt-5 text-foreground">
               Tell us what you are <Mark>trying to fix.</Mark>
             </KineticHeading>

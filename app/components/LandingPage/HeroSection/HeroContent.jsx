@@ -8,12 +8,15 @@ import CtaLink from "@/app/components/Home/CtaLink";
 import { Mark } from "@/app/components/Home/Surface";
 import { useLoopingStages } from "@/app/components/patterns/useLoopingStages";
 import { CircuitHubCompact } from "./CircuitHub";
+import { productCountWord } from "@/app/data/products";
 
 // Each phrase lights the wire to the thing that does it.
 const PHRASES = [
   { text: "your sign-in.", node: "authix" },
   { text: "your welcome emails.", node: "mailer" },
+  { text: "your counter and your CRM.", node: "bms" },
   { text: "your online store.", node: "services" },
+  { text: "your whole business.", node: "bms" },
   { text: "your team's spending.", node: "finance" },
   { text: "your design system.", node: "ui" },
   { text: "your daily planning.", node: "notlix" },
@@ -74,8 +77,9 @@ export default function HeroContent() {
         </h1>
 
         <p className="mt-6 font-semibold text-md max-w-[58ch] text-foreground">
-          We build CRMs, POS systems, business websites and SaaS MVPs for
-          teams in Pakistan and worldwide, on top of six products we design
+          We set up Neuctra BMS as your CRM, POS and ERP in one system, and
+          build business websites and SaaS MVPs for teams in Pakistan and
+          worldwide, on top of {productCountWord} products we design
           and run ourselves.
         </p>
 

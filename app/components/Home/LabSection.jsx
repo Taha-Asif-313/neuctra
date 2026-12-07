@@ -18,7 +18,7 @@ export default function LabSection() {
     <section aria-labelledby="lab-heading">
         <div className="section-y mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:items-center lg:gap-16 lg:px-8">
           <div className="lg:col-span-5">
-            <Eyebrow index="05">Neuctra Lab</Eyebrow>
+            <Eyebrow index="06">Neuctra Lab</Eyebrow>
             <KineticHeading id="lab-heading" className="t-h2 mt-5 text-foreground">
               Understand the technology.{" "}
               <span className="text-primary">Then build something real.</span>

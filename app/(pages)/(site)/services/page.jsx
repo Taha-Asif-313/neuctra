@@ -11,8 +11,6 @@ import {
   Search,
   ShoppingCart,
   Sparkles,
-  Store,
-  UsersRound,
   Workflow,
 } from "lucide-react";
 import seoServices from "@/app/data/seoServices";
@@ -20,7 +18,7 @@ import seoServices from "@/app/data/seoServices";
 export const metadata = {
   title: "Custom Software & Business Technology Services",
   description:
-    "Build a custom SaaS, CRM, POS, CMS website, e-commerce store, or workflow solution with Neuctra. Explore services shaped around business needs.",
+    "Get CRM, POS and ERP in one system with Neuctra BMS, or build a custom SaaS, CMS website, e-commerce store, or workflow solution with Neuctra.",
   alternates: {
     canonical: "/services",
   },
@@ -34,22 +32,16 @@ const serviceCards = [
       "We build your business website and provide an admin panel to manage pages, posts, images, and other content yourself, similar to the content control WordPress provides.",
   },
   {
-    icon: UsersRound,
-    title: "CRM solutions",
+    icon: Boxes,
+    title: "CRM, POS & ERP in one, with Neuctra BMS",
     description:
-      "Centralize customer records, leads, follow-ups, and sales workflows in a CRM tailored to how your business manages relationships.",
+      "Instead of a separate CRM, POS and back office, we set up Neuctra BMS for your business: leads, counter sales, stock, orders, team and accounts share one set of records.",
   },
   {
     icon: ShoppingCart,
     title: "Custom SaaS & web apps",
     description:
       "From MVPs to full product experiences, we design and build software that supports real workflows, user journeys, and business operations.",
-  },
-  {
-    icon: Store,
-    title: "POS systems for every kind of store",
-    description:
-      "Point-of-sale setups tailored to restaurants, online sellers, cash-and-carry shops, and small stalls, with workflows shaped around how you sell.",
   },
   {
     icon: ShoppingCart,
@@ -75,7 +67,7 @@ const coreCapabilities = [
   "Custom software development",
   "SaaS products and platforms",
   "CMS-managed business websites",
-  "CRM systems and workflows",
+  "CRM, POS and ERP with Neuctra BMS",
   "Tailored technology solutions",
 ];
 
@@ -94,9 +86,9 @@ export default function ServicesPage() {
           </h1>
           <p className="mt-5 max-w-3xl text-base text-secondary">
             Neuctra helps businesses build and manage their digital operations:
-            custom websites with an admin panel for content updates, CRM
-            workflows, tailored POS systems, and fully hosted e-commerce
-            stores, all shaped around real-world operations.
+            CRM, POS and ERP in one system with Neuctra BMS, custom websites
+            with an admin panel for content updates, and fully hosted
+            e-commerce stores, all shaped around real-world operations.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
